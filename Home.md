@@ -5,7 +5,7 @@
     - fullscreen
     - icon
     - animations
-- Connexion
+- Connexion -> authJs
     - save avancement
 - x&, x10, x100, max, to next
 - Click sur la voiture
